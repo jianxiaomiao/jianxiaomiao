@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="396" viewBox="0 0 1080 396" font-family="Helvetica,Arial,sans-serif" fill="#191918" role="img" aria-labelledby="title">
+<title id="title">Nexus → FlowOps 异步投递工单 · Nexus → NewCrisp 申请授权 · NewCrisp → Nexus 核验会话</title>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.4" fill="#bdbdb4"/></pattern></defs>
+<rect width="1080" height="396" rx="9" fill="#f6f5f0"/>
+
+<rect width="1080" height="396" fill="url(#dots)" opacity=".7"/>
+<g fill="none" stroke="#ff501c" stroke-width="4">
+<path d="M294 167h47q19 0 19-19v-28q0-19 19-19h391"/>
+<path d="M294 201h82q19 0 19 19v26q0 19 19 19h356"/>
+<path d="M786 333H357q-19 0-19-19v-60q0-19-19-19h-10" stroke-dasharray="10 8" stroke="#484842"/></g>
+<path fill="#ff501c" d="M786 101l-21-11v22zM786 265l-21-11v22z"/>
+<path fill="#484842" d="M294 235l21-11v22z"/>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif" text-anchor="middle" font-size="34" font-weight="500">
+<text x="573" y="82">HTTP 异步工单</text>
+<text x="583" y="245">申请客服授权</text>
+<text x="583" y="318">核验会话状态</text></g>
+<g transform="translate(34 134)">
+<rect width="260" height="134" rx="9" fill="#191918" stroke="#191918" stroke-width="2"/>
+<g transform="translate(103 11) scale(1.5)" fill="none" stroke="#f6f5f0" stroke-width="1.7"><g><path d="M2 12 18 4l16 8-16 8zM2 24l6-3 10 5 10-5 6 3-16 8z"></path><path d="m2 18 5-2.5L18 21l11-5.5 5 2.5-16 8z" fill="#ff501c" stroke="none"></path></g></g>
+<text x="130" y="108" font-size="40" text-anchor="middle" font-weight="bold" letter-spacing="-1" fill="#f6f5f0">Nexus</text></g><g transform="translate(786 34)">
+<rect width="260" height="134" rx="9" fill="#fffefa" stroke="#bdbdb4" stroke-width="2"/>
+<g transform="translate(103 11) scale(1.5)" fill="none" stroke="#191918" stroke-width="1.7"><g><path d="M9 9h16v18H9V9M9 18h16"></path><path d="M4 4h10v10H4zM20 22h10v10H20z" fill="#fffefa"></path><circle cx="25" cy="9" r="5" stroke="none" fill="#ff501c"></circle></g></g>
+<text x="130" y="108" font-size="40" text-anchor="middle" font-weight="bold" letter-spacing="-1" fill="#191918">FlowOps</text></g><g transform="translate(786 228)">
+<rect width="260" height="134" rx="9" fill="#fffefa" stroke="#bdbdb4" stroke-width="2"/>
+<g transform="translate(103 11) scale(1.5)" fill="none" stroke="#191918" stroke-width="1.7"><g><path d="M3 6h30v21H17l-8 6v-6H3z"></path><path d="M9 16h4m3 0h4m3 0h4" stroke="#ff501c" stroke-width="3"></path></g></g>
+<text x="130" y="108" font-size="40" text-anchor="middle" font-weight="bold" letter-spacing="-1" fill="#191918">NewCrisp</text></g>
+</svg>
