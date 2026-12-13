@@ -10,24 +10,15 @@
 
 ## 精选项目 · Selected Works
 
-<a href="https://github.com/jianxiaomiao/Nexus"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/nexus-dark.svg">
-  <img alt="01 Nexus · 开发者 API 平台，查看源码" src="./assets/nexus.svg" width="100%">
-</picture></a>
+<p><a href="https://github.com/jianxiaomiao/Nexus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nexus-dark.svg"><img alt="01 Nexus · 开发者 API 平台，查看源码" src="./assets/nexus.svg" width="100%"></picture></a></p>
 
 **[Nexus](https://github.com/jianxiaomiao/Nexus)** 让开发者签发 API Key、查询应用配额和调用记录。异步截图任务在受理时用短事务扣减配额，完成后按配置发送 Webhook 通知。后端使用 Java 21 和 Spring Boot 4.1.1。
 
-<a href="https://github.com/jianxiaomiao/flowOps"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/flowops-dark.svg">
-  <img alt="02 FlowOps · 多租户工单与工作流，查看源码" src="./assets/flowops.svg" width="100%">
-</picture></a>
+<p><a href="https://github.com/jianxiaomiao/flowOps"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flowops-dark.svg"><img alt="02 FlowOps · 多租户工单与工作流，查看源码" src="./assets/flowops.svg" width="100%"></picture></a></p>
 
 **[FlowOps](https://github.com/jianxiaomiao/flowOps)** 将工单分派到指定部门，用版本号校验认领操作，记录从接单到方案确认的状态变化。基于 Spring Boot 3.5.16，内部通知使用 RabbitMQ。
 
-<a href="https://github.com/jianxiaomiao/newCrisp"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/newcrisp-dark.svg">
-  <img alt="03 NewCrisp · 实时客服工作台，查看源码" src="./assets/newcrisp.svg" width="100%">
-</picture></a>
+<p><a href="https://github.com/jianxiaomiao/newCrisp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/newcrisp-dark.svg"><img alt="03 NewCrisp · 实时客服工作台，查看源码" src="./assets/newcrisp.svg" width="100%"></picture></a></p>
 
 **[NewCrisp](https://github.com/jianxiaomiao/newCrisp)** 连接访客聊天窗与客服工作台。WebSocket 重连后，客户端从当前会话最后已加载的消息序号开始补拉后续消息。后端使用 Spring Boot 4.1.1。
 
